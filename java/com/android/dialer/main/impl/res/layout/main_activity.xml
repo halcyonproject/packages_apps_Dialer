@@ -27,11 +27,16 @@
       android:id="@+id/toolbar"
       layout="@layout/toolbar_layout"/>
 
-  <androidx.coordinatorlayout.widget.CoordinatorLayout
-      android:id="@+id/coordinator_layout"
+  <eightbitlab.com.blurview.BlurTarget
+      android:id="@+id/blur_target"
       android:layout_width="match_parent"
       android:layout_height="match_parent"
       android:layout_below="@+id/toolbar">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:id="@+id/coordinator_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
 
     <!-- Holds SpeedDial, Call Log, Contacts, Voicemail and Search fragments -->
     <FrameLayout
@@ -46,7 +51,8 @@
 
     <include android:id="@+id/promotion_bottom_sheet"
         layout="@layout/promotion_bottom_sheet"/>
-  </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+  </eightbitlab.com.blurview.BlurTarget>
 
   <!-- BottomNavBar -->
   <com.android.dialer.main.impl.bottomnav.BottomNavBar
